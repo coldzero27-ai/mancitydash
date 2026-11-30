@@ -1,7 +1,19 @@
 {
- "updated": "2026-11-29T20:47:46Z",
+ "updated": "2026-11-30T02:31:05Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "'Clear as day!'",
+   "img": null,
+   "video": null,
+   "time": "2026-11-30T00:05:03Z"
+  },
+  {
+   "title": "'Manchester City have just been robbed of three points'",
+   "img": null,
+   "video": null,
+   "time": "2026-11-29T21:18:20Z"
+  },
   {
    "title": "Blatant handball? Foul? Hair pull?",
    "img": null,
@@ -9,82 +21,70 @@
    "time": "2026-11-29T20:44:18Z"
   },
   {
-   "title": "Highlights | Arsenal 2-2 Manchester City | bitesize",
+   "title": "Arsenal not at their best - but do they have realistic title rivals?",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:30:00Z"
+   "time": "2026-11-29T20:30:23Z"
   },
   {
-   "title": "Premier League: Arsenal draw 2-2 with Manchester City",
+   "title": "Brilliant Bouaddi and Anderson impress",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:24:36Z"
+   "time": "2026-11-29T18:34:56Z"
   },
   {
-   "title": "Arsenal 2 - Manchester City 2 match report: empty calories",
+   "title": "Why counter-attacks will be crucial for Man City against Arsenal",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:19:47Z"
+   "time": "2026-11-29T06:51:26Z"
   },
   {
-   "title": "Handball and Doku hair-pull: Timber addresses his controversial moments against Manchester City",
+   "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:19:18Z"
+   "time": "2026-11-29T06:25:57Z"
   },
   {
-   "title": "Arsenal vs Manchester City was the best and worst of the modern Premier League",
+   "title": "'I'm not a magician'",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:07:59Z"
+   "time": "2026-11-27T16:36:46Z"
   },
   {
-   "title": "\"That's a shocking decision\": Manchester City rage after being denied penalty against Arsenal",
+   "title": "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:07:58Z"
+   "time": "2026-11-27T14:37:58Z"
   },
   {
-   "title": "\"The most obvious penalty you could imagine\": Manchester City furious over controversial decision against Arsenal",
+   "title": "Should Man City's owners be forced to sell?",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:02:04Z"
+   "time": "2026-11-27T12:53:24Z"
   },
   {
-   "title": "Did Arsenal get away with a handball against Manchester City?",
+   "title": "Man City fan questions Marc Guehi's recent struggles",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:00:22Z"
+   "time": "2026-11-27T11:42:36Z"
   },
   {
-   "title": "Premier League highlights: Arsenal 2-2 Manchester City",
+   "title": "Man City owners should be forced to sell, say clubs",
    "img": null,
    "video": null,
-   "time": "2026-11-29T20:00:10Z"
-  },
-  {
-   "title": "Arteta: We made things difficult for ourselves and Manchester City punished us at that moment",
-   "img": null,
-   "video": null,
-   "time": "2026-11-29T19:57:09Z"
-  },
-  {
-   "title": "Enzo Maresca says Manchester City ‘unlucky’ with refereeing vs. Arsenal after late penalty decision",
-   "img": null,
-   "video": null,
-   "time": "2026-11-29T19:55:49Z"
+   "time": "2026-11-27T06:38:14Z"
   }
  ],
  "ticker": [
+  "'Clear as day!'",
+  "'Manchester City have just been robbed of three points'",
   "Blatant handball? Foul? Hair pull?",
-  "Highlights | Arsenal 2-2 Manchester City | bitesize",
-  "Premier League: Arsenal draw 2-2 with Manchester City",
-  "Arsenal 2 - Manchester City 2 match report: empty calories",
-  "Handball and Doku hair-pull: Timber addresses his controversial moments against Manchester City",
-  "Arsenal vs Manchester City was the best and worst of the modern Premier League",
-  "\"That's a shocking decision\": Manchester City rage after being denied penalty against Arsenal",
-  "\"The most obvious penalty you could imagine\": Manchester City furious over controversial decision against Arsenal",
-  "Did Arsenal get away with a handball against Manchester City?",
-  "Premier League highlights: Arsenal 2-2 Manchester City"
+  "Arsenal not at their best - but do they have realistic title rivals?",
+  "Brilliant Bouaddi and Anderson impress",
+  "Why counter-attacks will be crucial for Man City against Arsenal",
+  "Arsenal v Man City: The title showdown that probably doesn't matter",
+  "'I'm not a magician'",
+  "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
+  "Should Man City's owners be forced to sell?"
  ]
 }
