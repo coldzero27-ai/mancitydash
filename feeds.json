@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-05T01:59:18Z",
+ "updated": "2026-12-05T10:30:43Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Man City XI vs Brentford: Predicted lineup and confirmed team news",
+   "img": null,
+   "video": null,
+   "time": "2026-12-05T09:16:50Z"
+  },
   {
    "title": "Andrews: Thiago ‘in a really good place’ to return against Man City",
    "img": null,
    "video": null,
-   "time": "2026-12-05T00:08:12Z"
+   "time": "2026-12-05T09:13:41Z"
   },
   {
-   "title": "Beth Mead and Vivianne Miedema SPLIT after four years together",
+   "title": "Real Madrid among suitors for Manchester City star facing uncertain transfer situation",
    "img": null,
    "video": null,
-   "time": "2026-12-04T23:14:03Z"
+   "time": "2026-12-05T08:52:25Z"
   },
   {
-   "title": "Wamser stars as Germany thrash Peru in friendly",
+   "title": "Arrest after brick hits police at football match",
    "img": null,
    "video": null,
-   "time": "2026-12-04T23:00:00Z"
+   "time": "2026-12-05T08:45:10Z"
   },
   {
-   "title": "Watch Manchester City vs Leeds United",
+   "title": "Arrest after brick hits policeman at Liverpool Man City match",
    "img": null,
    "video": null,
-   "time": "2026-12-04T22:55:50Z"
+   "time": "2026-12-05T08:45:10Z"
   },
   {
-   "title": "Flick Could Rest Rodri Ahead of Manchester City Clash",
+   "title": "Brentford vs Manchester City: Match Preview & XI Score Breakdown",
    "img": null,
    "video": null,
-   "time": "2026-12-04T22:54:37Z"
+   "time": "2026-12-05T08:00:52Z"
   },
   {
-   "title": "Football gossip: Donnarumma, Araujo, Varela, Abraham, Zirkzee, Lankshear, Le Bris, Keane, Lewandowski, Yassine",
+   "title": "Why Man City Chose Not to Sign Back-Up Striker to Erling Haaland During Summer Transfer Window",
    "img": null,
    "video": null,
-   "time": "2026-12-04T22:51:24Z"
+   "time": "2026-12-05T08:00:00Z"
   },
   {
-   "title": "Rayan Cherki potentially in line for Manchester City return as Enzo Maresca hints at changes",
+   "title": "One Enzo Maresca move has unlocked a big summer signing at Manchester City",
    "img": null,
    "video": null,
-   "time": "2026-12-04T22:46:37Z"
+   "time": "2026-12-05T07:34:16Z"
   },
   {
-   "title": "Match Report. Manchester City Under-18s 3 Newcastle United Under-18s 2",
+   "title": "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
    "img": null,
    "video": null,
-   "time": "2026-12-04T21:57:55Z"
+   "time": "2026-12-05T07:02:00Z"
   },
   {
-   "title": "Win or Learn: Finding the Balance",
+   "title": "Man City goalkeepers interview: Gianluigi Donnarumma, Geronimo Rulli and Marcus Bettinelli discuss how they drive each other on",
    "img": null,
    "video": null,
-   "time": "2026-12-04T21:00:00Z"
+   "time": "2026-12-05T07:01:41Z"
   },
   {
-   "title": "Manchester City Gets a Special Edition Kit by PUMA and C.P. Company",
+   "title": "Inside the Everton vs Burnley appeal – and its potential impact on Man City case",
    "img": null,
    "video": null,
-   "time": "2026-12-04T20:33:45Z"
+   "time": "2026-12-05T07:00:00Z"
   },
   {
-   "title": "Manchester City Intensify North Africa Scouting Drive With Move For Developing U17 Algeria Prospect",
+   "title": "Leeds v Ipswich: Why City loss will have confirmed one thing to boss",
    "img": null,
    "video": null,
-   "time": "2026-12-04T20:30:00Z"
-  },
-  {
-   "title": "City to travel to Barnet for FA Youth Cup fourth round",
-   "img": null,
-   "video": null,
-   "time": "2026-12-04T20:15:00Z"
+   "time": "2026-12-05T07:00:00Z"
   }
  ],
  "ticker": [
+  "Man City XI vs Brentford: Predicted lineup and confirmed team news",
   "Andrews: Thiago ‘in a really good place’ to return against Man City",
-  "Beth Mead and Vivianne Miedema SPLIT after four years together",
-  "Wamser stars as Germany thrash Peru in friendly",
-  "Watch Manchester City vs Leeds United",
-  "Flick Could Rest Rodri Ahead of Manchester City Clash",
-  "Football gossip: Donnarumma, Araujo, Varela, Abraham, Zirkzee, Lankshear, Le Bris, Keane, Lewandowski, Yassine",
-  "Rayan Cherki potentially in line for Manchester City return as Enzo Maresca hints at changes",
-  "Match Report. Manchester City Under-18s 3 Newcastle United Under-18s 2",
-  "Win or Learn: Finding the Balance",
-  "Manchester City Gets a Special Edition Kit by PUMA and C.P. Company"
+  "Real Madrid among suitors for Manchester City star facing uncertain transfer situation",
+  "Arrest after brick hits police at football match",
+  "Arrest after brick hits policeman at Liverpool Man City match",
+  "Brentford vs Manchester City: Match Preview & XI Score Breakdown",
+  "Why Man City Chose Not to Sign Back-Up Striker to Erling Haaland During Summer Transfer Window",
+  "One Enzo Maresca move has unlocked a big summer signing at Manchester City",
+  "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
+  "Man City goalkeepers interview: Gianluigi Donnarumma, Geronimo Rulli and Marcus Bettinelli discuss how they drive each other on"
  ]
 }
