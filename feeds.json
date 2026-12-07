@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-06T18:06:08Z",
+ "updated": "2026-12-07T00:31:29Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Manchester City reiterate position as Premier League publishes full ruling",
+   "title": "Andy Burnham to reveal details of Manchester City meetings",
    "img": null,
    "video": null,
-   "time": "2026-12-06T17:53:59Z"
-  },
-  {
-   "title": "Manchester City Could Face Barcelona With a Weakened Squad in the Champions League",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T17:50:34Z"
-  },
-  {
-   "title": "Manchester City vs Premier League: Full Timeline Of 115 Charges Scandal And Ruling",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T17:39:48Z"
-  },
-  {
-   "title": "Manchester City director quit a week after Premier League interview request, 114-charge ruling reveals",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T17:35:23Z"
+   "time": "2026-12-07T00:01:14Z"
   },
   {
    "title": "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk | Football News",
    "img": null,
    "video": null,
-   "time": "2026-12-06T17:32:36Z"
+   "time": "2026-12-06T23:48:03Z"
   },
   {
-   "title": "Manchester City execs accused of acting dishonestly in full 958-page report on charges case",
+   "title": "Injuries Complicate Barcelona's Preparations Ahead of Manchester City Clash",
    "img": null,
    "video": null,
-   "time": "2026-12-06T17:24:41Z"
-  },
-  {
-   "title": "Damning 958 page document accuses top Manchester City officials of financial cheating scandal",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T17:13:30Z"
-  },
-  {
-   "title": "Full 958-page decision on Manchester City guilty verdict released: Key findings, details on next steps",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T17:04:31Z"
-  },
-  {
-   "title": "Premier League releases full written reasons of Man City charges guilty verdict judgement",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T16:57:47Z"
-  },
-  {
-   "title": "Commission says Manchester City officials misled inquiry into club finances",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T16:52:30Z"
-  },
-  {
-   "title": "Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme",
-   "img": null,
-   "video": null,
-   "time": "2026-12-06T16:34:11Z"
+   "time": "2026-12-06T23:45:11Z"
   },
   {
    "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
    "img": null,
    "video": null,
-   "time": "2026-12-06T16:30:00Z"
+   "time": "2026-12-06T23:45:00Z"
+  },
+  {
+   "title": "Manchester City's Disguised Funding Scheme: the eight people who knew...and the one who didn't",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T23:08:40Z"
+  },
+  {
+   "title": "How can this pass the ‘sniff test’?, Manchester City exec asked",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T23:02:30Z"
+  },
+  {
+   "title": "‘Strictly between you and I’: the circle of secrecy inside Manchester City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T23:02:30Z"
+  },
+  {
+   "title": "'We can do what we want': the Manchester City emails that show how owner money became sponsorship",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T23:02:30Z"
+  },
+  {
+   "title": "PREVIEW | Barcelona vs Manchester City: team news, lineups, predictions (Champions League 08/12)",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T21:50:00Z"
+  },
+  {
+   "title": "Premier League: Official 'lied consistently' over Manchester City case",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T21:45:49Z"
+  },
+  {
+   "title": "Manchester City Respond to Premier League With Official Statement",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T21:45:40Z"
+  },
+  {
+   "title": "Man City timeline: From Abu Dhabi takeover to 115 Premier League charges",
+   "img": null,
+   "video": null,
+   "time": "2026-12-06T21:36:20Z"
   }
  ],
  "ticker": [
-  "Manchester City reiterate position as Premier League publishes full ruling",
-  "Manchester City Could Face Barcelona With a Weakened Squad in the Champions League",
-  "Manchester City vs Premier League: Full Timeline Of 115 Charges Scandal And Ruling",
-  "Manchester City director quit a week after Premier League interview request, 114-charge ruling reveals",
+  "Andy Burnham to reveal details of Manchester City meetings",
   "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk | Football News",
-  "Manchester City execs accused of acting dishonestly in full 958-page report on charges case",
-  "Damning 958 page document accuses top Manchester City officials of financial cheating scandal",
-  "Full 958-page decision on Manchester City guilty verdict released: Key findings, details on next steps",
-  "Premier League releases full written reasons of Man City charges guilty verdict judgement",
-  "Commission says Manchester City officials misled inquiry into club finances"
+  "Injuries Complicate Barcelona's Preparations Ahead of Manchester City Clash",
+  "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
+  "Manchester City's Disguised Funding Scheme: the eight people who knew...and the one who didn't",
+  "How can this pass the ‘sniff test’?, Manchester City exec asked",
+  "‘Strictly between you and I’: the circle of secrecy inside Manchester City",
+  "'We can do what we want': the Manchester City emails that show how owner money became sponsorship",
+  "PREVIEW | Barcelona vs Manchester City: team news, lineups, predictions (Champions League 08/12)",
+  "Premier League: Official 'lied consistently' over Manchester City case"
  ]
 }
