@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-08T10:13:25Z",
+ "updated": "2026-12-08T22:01:06Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Un expresidente del Manchester City exige la destitución de los directivos declarados culpables",
+   "title": "Mourinho wants Bernardo Silva's Premier League medal",
    "img": null,
    "video": null,
-   "time": "2026-12-08T09:53:03Z"
+   "time": "2026-12-08T21:24:46Z"
+  },
+  {
+   "title": "What we know about Burnham's meetings with Man City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-08T17:30:38Z"
+  },
+  {
+   "title": "Manchester City say their defence is irrefutable",
+   "img": null,
+   "video": null,
+   "time": "2026-12-08T16:11:05Z"
   },
   {
    "title": "'In the game, no friends'",
@@ -21,70 +33,58 @@
    "time": "2026-12-08T09:38:31Z"
   },
   {
-   "title": "Exeter City's Manchester City FA Cup draw 'fantastic' - Matt Taylor",
-   "img": null,
-   "video": null,
-   "time": "2026-12-08T09:38:31Z"
-  },
-  {
-   "title": "Is Manchester City investigation putting a strain on UK-Abu Dhabi relations?",
-   "img": null,
-   "video": null,
-   "time": "2026-12-08T09:32:45Z"
-  },
-  {
-   "title": "PREVIEW | FC Barcelona v Manchester City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-08T09:30:54Z"
-  },
-  {
-   "title": "Barcelona vs. Manchester City 2026 livestream: How to watch Champions League for free",
-   "img": null,
-   "video": null,
-   "time": "2026-12-08T09:30:53Z"
-  },
-  {
-   "title": "Manchester City news: Guehi 'really struggling at the moment' - Hart",
-   "img": null,
-   "video": null,
-   "time": "2026-12-08T09:25:42Z"
-  },
-  {
-   "title": "Burnham 'failed to declare another dinner with Man City chiefs' as he faces demands to come clean on ties",
-   "img": null,
-   "video": null,
-   "time": "2026-12-08T09:03:25Z"
-  },
-  {
-   "title": "'Startling details' in 958-page report",
-   "img": null,
-   "video": null,
-   "time": "2026-12-08T08:49:12Z"
-  },
-  {
    "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
    "img": null,
    "video": null,
    "time": "2026-12-08T08:46:12Z"
   },
   {
-   "title": "Barcelona vs Manchester City predictions: Champions League bet builder, tips and odds",
+   "title": "The unexpected and surprising details in the 958-page Man City document",
    "img": null,
    "video": null,
-   "time": "2026-12-08T08:41:00Z"
+   "time": "2026-12-07T18:37:10Z"
+  },
+  {
+   "title": "Guehi has no regrets over Man City move",
+   "img": null,
+   "video": null,
+   "time": "2026-12-07T18:24:36Z"
+  },
+  {
+   "title": "'Kick out those responsible'",
+   "img": null,
+   "video": null,
+   "time": "2026-12-07T15:31:21Z"
+  },
+  {
+   "title": "Maresca 'did not speak' about charges when joining",
+   "img": null,
+   "video": null,
+   "time": "2026-12-07T15:07:05Z"
+  },
+  {
+   "title": "'We did not speak about the charges'",
+   "img": null,
+   "video": null,
+   "time": "2026-12-07T14:59:48Z"
+  },
+  {
+   "title": "Man City fan reacts to 958-page document",
+   "img": null,
+   "video": null,
+   "time": "2026-12-07T14:48:37Z"
   }
  ],
  "ticker": [
-  "Un expresidente del Manchester City exige la destitución de los directivos declarados culpables",
+  "Mourinho wants Bernardo Silva's Premier League medal",
+  "What we know about Burnham's meetings with Man City",
+  "Manchester City say their defence is irrefutable",
   "'In the game, no friends'",
   "Man City draw 'absolutely fantastic', says Exeter boss",
-  "Exeter City's Manchester City FA Cup draw 'fantastic' - Matt Taylor",
-  "Is Manchester City investigation putting a strain on UK-Abu Dhabi relations?",
-  "PREVIEW | FC Barcelona v Manchester City",
-  "Barcelona vs. Manchester City 2026 livestream: How to watch Champions League for free",
-  "Manchester City news: Guehi 'really struggling at the moment' - Hart",
-  "Burnham 'failed to declare another dinner with Man City chiefs' as he faces demands to come clean on ties",
-  "'Startling details' in 958-page report"
+  "Is Rodri Barca's missing piece of Champions League jigsaw?",
+  "The unexpected and surprising details in the 958-page Man City document",
+  "Guehi has no regrets over Man City move",
+  "'Kick out those responsible'",
+  "Maresca 'did not speak' about charges when joining"
  ]
 }
