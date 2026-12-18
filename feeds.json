@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-17T23:46:19Z",
+ "updated": "2026-12-18T04:27:50Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Everton Crush Fleetwood's League Cup Dreams, Set Up Manchester City Showdown",
+   "img": null,
+   "video": null,
+   "time": "2026-12-18T04:06:13Z"
+  },
+  {
+   "title": "Micah Richards: Manchester City star Nico O’Reilly has everything to become one of the greats",
+   "img": null,
+   "video": null,
+   "time": "2026-12-18T03:32:36Z"
+  },
+  {
+   "title": "Manchester City (GRIMACE) v Manchester UTD (UNLEASHED) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-18T03:26:10Z"
+  },
+  {
+   "title": "Everton vs Manchester City Box Score - February 02, 2027 - The Athletic",
+   "img": null,
+   "video": null,
+   "time": "2026-12-18T00:31:17Z"
+  },
+  {
+   "title": "Carabao Cup Draw Sets Everton Against Manchester City, Liverpool Against Crystal Palace: 11 outlets compared",
+   "img": null,
+   "video": null,
+   "time": "2026-12-18T00:20:39Z"
+  },
+  {
+   "title": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
+   "img": null,
+   "video": null,
+   "time": "2026-12-17T23:57:08Z"
+  },
   {
    "title": "Barcelona target Erling Haaland to add to Manchester City woes, Man Utd turn to Al Nassr defender - Paper Round",
    "img": null,
@@ -9,46 +45,22 @@
    "time": "2026-12-17T23:41:00Z"
   },
   {
-   "title": "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace",
+   "title": "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace - The Athletic",
    "img": null,
    "video": null,
    "time": "2026-12-17T23:08:42Z"
   },
   {
-   "title": "Tottenham Hotspur v Manchester City | 2024-25 | Full Match Replay",
+   "title": "Merseyside rivals kept apart as Man City face Everton, Liverpool meet Palace in semi-finals",
    "img": null,
    "video": null,
-   "time": "2026-12-17T22:57:14Z"
-  },
-  {
-   "title": "Carabao Cup Semi-Final draw: Man City v Everton, Liverpool v Palace",
-   "img": null,
-   "video": null,
-   "time": "2026-12-17T22:52:32Z"
-  },
-  {
-   "title": "Erling Haaland addresses Man Utd switch amid Man City's Premier League appeal battle",
-   "img": null,
-   "video": null,
-   "time": "2026-12-17T22:37:14Z"
+   "time": "2026-12-17T22:56:00Z"
   },
   {
    "title": "Manchester City and Liverpool reach Carabao Cup semi-finals as Rayan Cherki stars",
    "img": null,
    "video": null,
    "time": "2026-12-17T22:34:22Z"
-  },
-  {
-   "title": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-   "img": null,
-   "video": null,
-   "time": "2026-12-17T22:31:07Z"
-  },
-  {
-   "title": "Liverpool face Palace in semi-finals as Man City and Everton clash",
-   "img": null,
-   "video": null,
-   "time": "2026-12-17T22:31:00Z"
   },
   {
    "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
@@ -61,30 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-17T22:25:00Z"
-  },
-  {
-   "title": "Everton drawn against Manchester City in Carabao Cup Semi Finals",
-   "img": null,
-   "video": null,
-   "time": "2026-12-17T22:24:40Z"
-  },
-  {
-   "title": "Everton win sets up semi-final battle with Manchester City in Carabao Cup",
-   "img": null,
-   "video": null,
-   "time": "2026-12-17T22:20:01Z"
   }
  ],
  "ticker": [
-  "Barcelona target Erling Haaland to add to Manchester City woes, Man Utd turn to Al Nassr defender - Paper Round",
-  "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace",
-  "Tottenham Hotspur v Manchester City | 2024-25 | Full Match Replay",
-  "Carabao Cup Semi-Final draw: Man City v Everton, Liverpool v Palace",
-  "Erling Haaland addresses Man Utd switch amid Man City's Premier League appeal battle",
-  "Manchester City and Liverpool reach Carabao Cup semi-finals as Rayan Cherki stars",
+  "Everton Crush Fleetwood's League Cup Dreams, Set Up Manchester City Showdown",
+  "Micah Richards: Manchester City star Nico O’Reilly has everything to become one of the greats",
+  "Manchester City (GRIMACE) v Manchester UTD (UNLEASHED) Odds",
+  "Everton vs Manchester City Box Score - February 02, 2027 - The Athletic",
+  "Carabao Cup Draw Sets Everton Against Manchester City, Liverpool Against Crystal Palace: 11 outlets compared",
   "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-  "Liverpool face Palace in semi-finals as Man City and Everton clash",
-  "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-  "City to face Everton in Carabao Cup semi-final"
+  "Barcelona target Erling Haaland to add to Manchester City woes, Man Utd turn to Al Nassr defender - Paper Round",
+  "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace - The Athletic",
+  "Merseyside rivals kept apart as Man City face Everton, Liverpool meet Palace in semi-finals",
+  "Manchester City and Liverpool reach Carabao Cup semi-finals as Rayan Cherki stars"
  ]
 }
