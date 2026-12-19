@@ -1,18 +1,60 @@
 {
- "updated": "2026-12-19T00:14:54Z",
+ "updated": "2026-12-19T05:36:47Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Manchester UTD (DECIMATOR) v Manchester City (ASSASSIN) Odds",
+   "title": "Manchester City vs. Hull City 2026 livestream: How to watch Premier League for free",
    "img": null,
    "video": null,
-   "time": "2026-12-18T23:25:47Z"
+   "time": "2026-12-19T05:01:26Z"
   },
   {
-   "title": "Manchester City (ASSASSIN) v Manchester UTD (DECIMATOR) Odds",
+   "title": "Hull City XI vs Manchester City – Predicted lineup and team news",
    "img": null,
    "video": null,
-   "time": "2026-12-18T22:51:44Z"
+   "time": "2026-12-19T05:00:00Z"
+  },
+  {
+   "title": "Manchester City vs Hull City – Match preview and team news",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T05:00:00Z"
+  },
+  {
+   "title": "Manchester United plot shock January move for former Manchester City star",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T03:56:21Z"
+  },
+  {
+   "title": "Manchester City vs Hull City, Premier League LIVE streaming info — When, where to watch MCI vs HUL?",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T03:52:16Z"
+  },
+  {
+   "title": "Manchester City auditors admit major financial blunder during club’s appeal",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T03:04:18Z"
+  },
+  {
+   "title": "Man City vs. Hull Predictions: Why Key Absentee Is Likely to Hurt Tigers",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T01:30:00Z"
+  },
+  {
+   "title": "U21s highlights: Arsenal 2-3 Manchester City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T01:22:14Z"
+  },
+  {
+   "title": "Manchester City vs Hull City predictions today (3pm KO): City to see off in-form Tigers",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T00:37:12Z"
   },
   {
    "title": "Full focus on Hull City - Khusanov",
@@ -21,70 +63,28 @@
    "time": "2026-12-18T22:30:00Z"
   },
   {
-   "title": "Exclusive: Gianluigi Donnarumma Fully-Committed to Manchester City Amid Recent Transfer Reports",
+   "title": "U21s report: Arsenal 2-3 Manchester City",
    "img": null,
    "video": null,
-   "time": "2026-12-18T21:31:00Z"
+   "time": "2026-12-18T21:41:52Z"
   },
   {
    "title": "Mad Friday in photos as revellers hit Manchester city centre for big pre-Christmas night out",
    "img": null,
    "video": null,
    "time": "2026-12-18T21:26:00Z"
-  },
-  {
-   "title": "Manchester City vs. Hull: Prediction, date, venue, and how to watch Premier League match",
-   "img": null,
-   "video": null,
-   "time": "2026-12-18T21:17:04Z"
-  },
-  {
-   "title": "EDS fight back to snatch thrilling late PL2 victory at Arsenal",
-   "img": null,
-   "video": null,
-   "time": "2026-12-18T21:00:00Z"
-  },
-  {
-   "title": "Manchester City boss Andrée Jeglertz says WSL is getting better ahead of Everton tie",
-   "img": null,
-   "video": null,
-   "time": "2026-12-18T20:46:10Z"
-  },
-  {
-   "title": "Madness brews on Mad Friday as Manchester city centre braces for 'chaos'",
-   "img": null,
-   "video": null,
-   "time": "2026-12-18T20:29:00Z"
-  },
-  {
-   "title": "Watch our Premier League 2 clash with Manchester City!",
-   "img": null,
-   "video": null,
-   "time": "2026-12-18T20:19:44Z"
-  },
-  {
-   "title": "John Stones reacts as Man Utd plot shock January move to solve key Pochettino issue",
-   "img": null,
-   "video": null,
-   "time": "2026-12-18T19:57:44Z"
-  },
-  {
-   "title": "Man City v Hull City: Key stats and talking points",
-   "img": null,
-   "video": null,
-   "time": "2026-12-18T19:40:47Z"
   }
  ],
  "ticker": [
-  "Manchester UTD (DECIMATOR) v Manchester City (ASSASSIN) Odds",
-  "Manchester City (ASSASSIN) v Manchester UTD (DECIMATOR) Odds",
-  "Full focus on Hull City - Khusanov",
-  "Exclusive: Gianluigi Donnarumma Fully-Committed to Manchester City Amid Recent Transfer Reports",
-  "Mad Friday in photos as revellers hit Manchester city centre for big pre-Christmas night out",
-  "Manchester City vs. Hull: Prediction, date, venue, and how to watch Premier League match",
-  "EDS fight back to snatch thrilling late PL2 victory at Arsenal",
-  "Manchester City boss Andrée Jeglertz says WSL is getting better ahead of Everton tie",
-  "Madness brews on Mad Friday as Manchester city centre braces for 'chaos'",
-  "Watch our Premier League 2 clash with Manchester City!"
+  "Manchester City vs. Hull City 2026 livestream: How to watch Premier League for free",
+  "Hull City XI vs Manchester City – Predicted lineup and team news",
+  "Manchester City vs Hull City – Match preview and team news",
+  "Manchester United plot shock January move for former Manchester City star",
+  "Manchester City vs Hull City, Premier League LIVE streaming info — When, where to watch MCI vs HUL?",
+  "Manchester City auditors admit major financial blunder during club’s appeal",
+  "Man City vs. Hull Predictions: Why Key Absentee Is Likely to Hurt Tigers",
+  "U21s highlights: Arsenal 2-3 Manchester City",
+  "Manchester City vs Hull City predictions today (3pm KO): City to see off in-form Tigers",
+  "Full focus on Hull City - Khusanov"
  ]
 }
