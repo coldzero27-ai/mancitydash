@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-19T20:03:55Z",
+ "updated": "2026-12-19T23:18:01Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Liverpool vs Spurs: Latest updates from Premier League clash",
+   "title": "Premier League - Manchester City 2 - 1 Hull City",
    "img": null,
    "video": null,
-   "time": "2026-12-19T19:56:23Z"
+   "time": "2026-12-19T23:09:30Z"
+  },
+  {
+   "title": "Shafaq News..Premier League: Manchester City closes gap on Arsenal - شفق نيوز",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T22:29:17Z"
+  },
+  {
+   "title": "Erling Haaland strikes twice to lift Manchester City to win over Hull City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T22:27:00Z"
+  },
+  {
+   "title": "Premier League: Haaland fires Manchester City past Hull to revive title bid",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T22:10:01Z"
+  },
+  {
+   "title": "Man City: Fan speaks about the club's win against Hull",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T21:58:49Z"
+  },
+  {
+   "title": "Man City 2-1 Hull: Erling Haaland scores twice but Gianluigi Donnarumma’s error leads to nervy ending at Etihad",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T21:53:04Z"
+  },
+  {
+   "title": "Maresca keeps defending Manchester City star despite his blunders",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T20:29:04Z"
+  },
+  {
+   "title": "Man City 2-1 Hull: Enzo Maresca says he was 'shaking' after Gianluigi Donnarumma error",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T20:23:19Z"
+  },
+  {
+   "title": "Cody Gakpo fires Liverpool to victory past Spurs — as it happened",
+   "img": null,
+   "video": null,
+   "time": "2026-12-19T19:56:07Z"
   },
   {
    "title": "Hull City: Fan speaks about the club's defeat against Man City",
@@ -21,70 +69,22 @@
    "time": "2026-12-19T19:15:00Z"
   },
   {
-   "title": "'HOWEVER, HOWEVER' - How Haaland VAR announcement stunned the Etihad",
+   "title": "Watch Manchester City vs Hull City",
    "img": null,
    "video": null,
-   "time": "2026-12-19T19:04:00Z"
-  },
-  {
-   "title": "Man City: Fan speaks about the club's win against Hull",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:50:28Z"
-  },
-  {
-   "title": "Maresca backs Donnarumma after another key error - 'One of the best goalkeepers in the world'",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:48:00Z"
-  },
-  {
-   "title": "Donnarumma slips up again to leave questions over Man City keeper",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:46:10Z"
-  },
-  {
-   "title": "Premier League live: score, updates and analysis",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:45:00Z"
-  },
-  {
-   "title": "Donnarumma howler is gift to Hull City, worrying Manchester City and Italy",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:45:00Z"
-  },
-  {
-   "title": "Enzo Maresca left ‘shaking’ after Donnarumma error sets up nervy finish",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:45:00Z"
-  },
-  {
-   "title": "Manchester City win, but what a blunder from Donnarumma!",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:40:19Z"
-  },
-  {
-   "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T18:36:00Z"
+   "time": "2026-12-19T19:10:28Z"
   }
  ],
  "ticker": [
-  "Liverpool vs Spurs: Latest updates from Premier League clash",
-  "Hull City: Fan speaks about the club's defeat against Man City",
-  "City 2-1 Hull: 2-minute highlights",
-  "'HOWEVER, HOWEVER' - How Haaland VAR announcement stunned the Etihad",
+  "Premier League - Manchester City 2 - 1 Hull City",
+  "Shafaq News..Premier League: Manchester City closes gap on Arsenal - شفق نيوز",
+  "Erling Haaland strikes twice to lift Manchester City to win over Hull City",
+  "Premier League: Haaland fires Manchester City past Hull to revive title bid",
   "Man City: Fan speaks about the club's win against Hull",
-  "Maresca backs Donnarumma after another key error - 'One of the best goalkeepers in the world'",
-  "Donnarumma slips up again to leave questions over Man City keeper",
-  "Premier League live: score, updates and analysis",
-  "Donnarumma howler is gift to Hull City, worrying Manchester City and Italy",
-  "Enzo Maresca left ‘shaking’ after Donnarumma error sets up nervy finish"
+  "Man City 2-1 Hull: Erling Haaland scores twice but Gianluigi Donnarumma’s error leads to nervy ending at Etihad",
+  "Maresca keeps defending Manchester City star despite his blunders",
+  "Man City 2-1 Hull: Enzo Maresca says he was 'shaking' after Gianluigi Donnarumma error",
+  "Cody Gakpo fires Liverpool to victory past Spurs — as it happened",
+  "Hull City: Fan speaks about the club's defeat against Man City"
  ]
 }
