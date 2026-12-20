@@ -1,18 +1,66 @@
 {
- "updated": "2026-12-20T02:10:27Z",
+ "updated": "2026-12-20T08:37:11Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Manchester City Council appoints new city solicitor",
+   "title": "Manchester UTD (LAVA) v Manchester City (AMBUSH) Odds",
    "img": null,
    "video": null,
-   "time": "2026-12-20T00:55:23Z"
+   "time": "2026-12-20T08:11:17Z"
+  },
+  {
+   "title": "Everton plot box office raid for ex-Man City gem as Newcastle United eye £68m full-back machine",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T07:00:00Z"
+  },
+  {
+   "title": "Watch Manchester City vs Hull City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T06:15:07Z"
+  },
+  {
+   "title": "Liverpool's next 5 games compared to Arsenal and Man City with Andoni Iraola task for 2027 clear",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T06:03:05Z"
   },
   {
    "title": "Man City 2-1 Hull: Erling Haaland scores twice but Gianluigi Donnarumma’s error leads to nervy ending at Etihad",
    "img": null,
    "video": null,
-   "time": "2026-12-20T00:53:04Z"
+   "time": "2026-12-20T05:52:19Z"
+  },
+  {
+   "title": "Manchester City have backed themselves into a corner with Donnarumma after Trafford sale",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T05:07:02Z"
+  },
+  {
+   "title": "Premier League: Haaland, Gakpo at the double for Manchester City, Liverpool",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T05:07:00Z"
+  },
+  {
+   "title": "Maresca makes his Donnarumma stance clear but City have a problem",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T05:00:00Z"
+  },
+  {
+   "title": "Reynolds chat inspires Kabore's first Wrexham goal",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T04:40:20Z"
+  },
+  {
+   "title": "Manchester City Council appoints new city solicitor",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T00:55:23Z"
   },
   {
    "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
@@ -25,66 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-20T00:01:36Z"
-  },
-  {
-   "title": "Man City 2-1 Hull: Enzo Maresca says he was 'shaking' after Gianluigi Donnarumma error",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T23:28:25Z"
-  },
-  {
-   "title": "Premier League - Manchester City 2 - 1 Hull City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T23:09:30Z"
-  },
-  {
-   "title": "Shafaq News..Premier League: Manchester City closes gap on Arsenal - شفق نيوز",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T22:29:17Z"
-  },
-  {
-   "title": "Erling Haaland strikes twice to lift Manchester City to win over Hull City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T22:27:00Z"
-  },
-  {
-   "title": "Premier League: Haaland fires Manchester City past Hull to revive title bid",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T22:10:01Z"
-  },
-  {
-   "title": "Maresca keeps defending Manchester City star despite his blunders",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T20:29:04Z"
-  },
-  {
-   "title": "Cody Gakpo fires Liverpool to victory past Spurs — as it happened",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T19:56:07Z"
-  },
-  {
-   "title": "Hull City: Fan speaks about the club's defeat against Man City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-19T19:40:37Z"
   }
  ],
  "ticker": [
-  "Manchester City Council appoints new city solicitor",
+  "Manchester UTD (LAVA) v Manchester City (AMBUSH) Odds",
+  "Everton plot box office raid for ex-Man City gem as Newcastle United eye £68m full-back machine",
+  "Watch Manchester City vs Hull City",
+  "Liverpool's next 5 games compared to Arsenal and Man City with Andoni Iraola task for 2027 clear",
   "Man City 2-1 Hull: Erling Haaland scores twice but Gianluigi Donnarumma’s error leads to nervy ending at Etihad",
-  "'He's forcing it' - What went wrong with Donnarumma blunder?",
-  "Donnarumma slips up again to leave questions over Man City keeper",
-  "Man City 2-1 Hull: Enzo Maresca says he was 'shaking' after Gianluigi Donnarumma error",
-  "Premier League - Manchester City 2 - 1 Hull City",
-  "Shafaq News..Premier League: Manchester City closes gap on Arsenal - شفق نيوز",
-  "Erling Haaland strikes twice to lift Manchester City to win over Hull City",
-  "Premier League: Haaland fires Manchester City past Hull to revive title bid",
-  "Maresca keeps defending Manchester City star despite his blunders"
+  "Manchester City have backed themselves into a corner with Donnarumma after Trafford sale",
+  "Premier League: Haaland, Gakpo at the double for Manchester City, Liverpool",
+  "Maresca makes his Donnarumma stance clear but City have a problem",
+  "Reynolds chat inspires Kabore's first Wrexham goal",
+  "Manchester City Council appoints new city solicitor"
  ]
 }
