@@ -1,30 +1,66 @@
 {
- "updated": "2026-12-21T01:52:55Z",
+ "updated": "2026-12-21T08:32:47Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Manchester City transfer rumours: Rayan Ait-Nouri",
+   "img": null,
+   "video": null,
+   "time": "2026-12-21T08:11:47Z"
+  },
+  {
+   "title": "'How on earth is that a pen?!' - Man City star Erling Haaland fumes over 'scandalous' Man Utd penalty decision against Arsenal",
+   "img": null,
+   "video": null,
+   "time": "2026-12-21T07:52:00Z"
+  },
+  {
+   "title": "Transfer news LIVE: Arsenal make Nusa breakthrough; two Man Utd deals",
+   "img": null,
+   "video": null,
+   "time": "2026-12-21T07:42:30Z"
+  },
+  {
+   "title": "SL Benfica/Manchester City Women vs Barcelona (W) - live score, predicted lineups and H2H stats",
+   "img": null,
+   "video": null,
+   "time": "2026-12-21T07:32:20Z"
+  },
+  {
+   "title": "John McGinn’s assessment of ‘naive’ Chelsea ahead of Blues vs Villa",
+   "img": null,
+   "video": null,
+   "time": "2026-12-21T07:00:00Z"
+  },
+  {
+   "title": "People: Abode; Amoria Group; Manchester City Council; MURCI; Boyds; Department",
+   "img": null,
+   "video": null,
+   "time": "2026-12-21T05:22:55Z"
+  },
   {
    "title": "Women's Super League: Man City thrash Everton to keep pressure on Chelsea as Alessia Russo scores in Arsenal win over Charlton",
    "img": null,
    "video": null,
-   "time": "2026-12-21T00:50:45Z"
+   "time": "2026-12-21T05:20:45Z"
   },
   {
-   "title": "Chelsea (DIRECTOR) v Manchester City (THREAT) Odds",
+   "title": "January transfers, Rayan Cherki stance, Ruben Dias worry - Man City questions answered",
    "img": null,
    "video": null,
-   "time": "2026-12-20T23:25:30Z"
+   "time": "2026-12-21T05:00:00Z"
   },
   {
    "title": "Shaw strikes as Manchester City fall short of Champions League top four",
    "img": null,
    "video": null,
-   "time": "2026-12-20T23:21:19Z"
+   "time": "2026-12-21T04:17:20Z"
   },
   {
-   "title": "🚨 Police have released an image of a man they want to speak to after the door of a Manchester city centre restaurant was damaged. The incident is reported to have happened at Dom's Italia on Deansgate at around 5.45am on Thursday, December 10. The restaurant's door 'was smashed by an unknown individual', Greater Manchester Police said on its city centre Facebook page. The post was accompanied by an image of a man officers want to speak to. \"Officers are appealing for information to help identify the man pictured as they believe he may be able to assist with enquiries,\" GMP said.",
+   "title": "Manchester Evening News. . There's a statue of a US President in the centre of Manchester - and the history goes back more than 150 years 🇺🇸 🇬🇧 #News #UnitedStates #AbrahamLincoln",
    "img": null,
    "video": null,
-   "time": "2026-12-20T22:32:17Z"
+   "time": "2026-12-20T21:09:23Z"
   },
   {
    "title": "Manchester City thrash Everton to keep pressure on WSL leaders Chelsea",
@@ -33,58 +69,22 @@
    "time": "2026-12-20T20:20:00Z"
   },
   {
-   "title": "From Italy: Family Matter Could Hasten Gianluigi Donnarumma’s Manchester City Exit",
+   "title": "Barcelona see Man City star as standout addition as Phil Foden exit chance revealed",
    "img": null,
    "video": null,
-   "time": "2026-12-20T20:00:00Z"
-  },
-  {
-   "title": "Former City star: Arsenal didn't respect Manchester United, and I can't comprehend what has happened!",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T19:57:04Z"
-  },
-  {
-   "title": "Micah Richards and Roy Keane get into heated debate over Marcus Rashford",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T19:31:10Z"
-  },
-  {
-   "title": "Women's Super League",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T18:45:00Z"
-  },
-  {
-   "title": "Erling Haaland blasts 'scandalous' Arsenal vs Man United penalty decision",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T18:44:22Z"
-  },
-  {
-   "title": "Women's Super League highlights: Manchester City 5-1 Everton",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T18:05:58Z"
-  },
-  {
-   "title": "WSL 2026-27: Manchester City beats Everton to sit second as league enters winter break",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T17:53:52Z"
+   "time": "2026-12-20T19:31:36Z"
   }
  ],
  "ticker": [
+  "Manchester City transfer rumours: Rayan Ait-Nouri",
+  "'How on earth is that a pen?!' - Man City star Erling Haaland fumes over 'scandalous' Man Utd penalty decision against Arsenal",
+  "Transfer news LIVE: Arsenal make Nusa breakthrough; two Man Utd deals",
+  "SL Benfica/Manchester City Women vs Barcelona (W) - live score, predicted lineups and H2H stats",
+  "John McGinn’s assessment of ‘naive’ Chelsea ahead of Blues vs Villa",
+  "People: Abode; Amoria Group; Manchester City Council; MURCI; Boyds; Department",
   "Women's Super League: Man City thrash Everton to keep pressure on Chelsea as Alessia Russo scores in Arsenal win over Charlton",
-  "Chelsea (DIRECTOR) v Manchester City (THREAT) Odds",
+  "January transfers, Rayan Cherki stance, Ruben Dias worry - Man City questions answered",
   "Shaw strikes as Manchester City fall short of Champions League top four",
-  "🚨 Police have released an image of a man they want to speak to after the door of a Manchester city centre restaurant was damaged. The incident is reported to have happened at Dom's Italia on Deansgate at around 5.45am on Thursday, December 10. The restaurant's door 'was smashed by an unknown individual', Greater Manchester Police said on its city centre Facebook page. The post was accompanied by an image of a man officers want to speak to. \"Officers are appealing for information to help identify the man pictured as they believe he may be able to assist with enquiries,\" GMP said.",
-  "Manchester City thrash Everton to keep pressure on WSL leaders Chelsea",
-  "From Italy: Family Matter Could Hasten Gianluigi Donnarumma’s Manchester City Exit",
-  "Former City star: Arsenal didn't respect Manchester United, and I can't comprehend what has happened!",
-  "Micah Richards and Roy Keane get into heated debate over Marcus Rashford",
-  "Women's Super League",
-  "Erling Haaland blasts 'scandalous' Arsenal vs Man United penalty decision"
+  "Manchester Evening News. . There's a statue of a US President in the centre of Manchester - and the history goes back more than 150 years 🇺🇸 🇬🇧 #News #UnitedStates #AbrahamLincoln"
  ]
 }
