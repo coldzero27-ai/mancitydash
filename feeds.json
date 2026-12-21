@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-20T22:43:07Z",
+ "updated": "2026-12-21T01:52:55Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Women's Super League: Man City thrash Everton to keep pressure on Chelsea as Alessia Russo scores in Arsenal win over Charlton",
+   "img": null,
+   "video": null,
+   "time": "2026-12-21T00:50:45Z"
+  },
+  {
+   "title": "Chelsea (DIRECTOR) v Manchester City (THREAT) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T23:25:30Z"
+  },
+  {
+   "title": "Shaw strikes as Manchester City fall short of Champions League top four",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T23:21:19Z"
+  },
   {
    "title": "🚨 Police have released an image of a man they want to speak to after the door of a Manchester city centre restaurant was damaged. The incident is reported to have happened at Dom's Italia on Deansgate at around 5.45am on Thursday, December 10. The restaurant's door 'was smashed by an unknown individual', Greater Manchester Police said on its city centre Facebook page. The post was accompanied by an image of a man officers want to speak to. \"Officers are appealing for information to help identify the man pictured as they believe he may be able to assist with enquiries,\" GMP said.",
    "img": null,
@@ -9,19 +27,7 @@
    "time": "2026-12-20T22:32:17Z"
   },
   {
-   "title": "Manchester Evening News. . There's a statue of a US President in the centre of Manchester - and the history goes back more than 150 years 🇺🇸 🇬🇧 #News #UnitedStates #AbrahamLincoln",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T21:09:23Z"
-  },
-  {
    "title": "Manchester City thrash Everton to keep pressure on WSL leaders Chelsea",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T20:20:00Z"
-  },
-  {
-   "title": "Manchester City close out year with big win against struggling Everton",
    "img": null,
    "video": null,
    "time": "2026-12-20T20:20:00Z"
@@ -37,6 +43,12 @@
    "img": null,
    "video": null,
    "time": "2026-12-20T19:57:04Z"
+  },
+  {
+   "title": "Micah Richards and Roy Keane get into heated debate over Marcus Rashford",
+   "img": null,
+   "video": null,
+   "time": "2026-12-20T19:31:10Z"
   },
   {
    "title": "Women's Super League",
@@ -61,30 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-20T17:53:52Z"
-  },
-  {
-   "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T17:21:00Z"
-  },
-  {
-   "title": "On the brink of exhaustion: Haaland sounds the alarm at Manchester City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-20T16:48:59Z"
   }
  ],
  "ticker": [
+  "Women's Super League: Man City thrash Everton to keep pressure on Chelsea as Alessia Russo scores in Arsenal win over Charlton",
+  "Chelsea (DIRECTOR) v Manchester City (THREAT) Odds",
+  "Shaw strikes as Manchester City fall short of Champions League top four",
   "🚨 Police have released an image of a man they want to speak to after the door of a Manchester city centre restaurant was damaged. The incident is reported to have happened at Dom's Italia on Deansgate at around 5.45am on Thursday, December 10. The restaurant's door 'was smashed by an unknown individual', Greater Manchester Police said on its city centre Facebook page. The post was accompanied by an image of a man officers want to speak to. \"Officers are appealing for information to help identify the man pictured as they believe he may be able to assist with enquiries,\" GMP said.",
-  "Manchester Evening News. . There's a statue of a US President in the centre of Manchester - and the history goes back more than 150 years 🇺🇸 🇬🇧 #News #UnitedStates #AbrahamLincoln",
   "Manchester City thrash Everton to keep pressure on WSL leaders Chelsea",
-  "Manchester City close out year with big win against struggling Everton",
   "From Italy: Family Matter Could Hasten Gianluigi Donnarumma’s Manchester City Exit",
   "Former City star: Arsenal didn't respect Manchester United, and I can't comprehend what has happened!",
+  "Micah Richards and Roy Keane get into heated debate over Marcus Rashford",
   "Women's Super League",
-  "Erling Haaland blasts 'scandalous' Arsenal vs Man United penalty decision",
-  "Women's Super League highlights: Manchester City 5-1 Everton",
-  "WSL 2026-27: Manchester City beats Everton to sit second as league enters winter break"
+  "Erling Haaland blasts 'scandalous' Arsenal vs Man United penalty decision"
  ]
 }
