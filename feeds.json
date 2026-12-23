@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-22T21:15:30Z",
+ "updated": "2026-12-23T01:34:59Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Man Utd target La Liga striker after Watkins rules out move - Paper Round",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T23:14:00Z"
+  },
+  {
+   "title": "Newcastle United – Manchester City – live · stream · lineups | Premier League | All Football - 懂球帝",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T22:43:15Z"
+  },
+  {
+   "title": "Everton vs Manchester City Live Stream – Where to Watch Premier League Free in HD | All Football - 懂球帝",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T22:42:03Z"
+  },
+  {
+   "title": "Nico O'Reilly becomes first Man City star to agree new deal since guilty verdict",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T22:21:00Z"
+  },
+  {
+   "title": "Release clause and loan: Manchester City close to snatching Barcelona's prized target",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T21:52:20Z"
+  },
+  {
+   "title": "Joe Hart weighs in on Gianluigi Donnarumma's Manchester City struggles",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T21:33:13Z"
+  },
+  {
+   "title": "What's Next In Manchester City Scandal After Appealing Financial Wrongdoing Verdict?",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T21:30:36Z"
+  },
   {
    "title": "Manchester City appeal hearing ends, ruling due by January 20",
    "img": null,
    "video": null,
    "time": "2026-12-22T20:52:14Z"
+  },
+  {
+   "title": "Man City charges latest, live updates, appeal news and reaction after guilty verdict from independent commission",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T20:38:33Z"
   },
   {
    "title": "Nico O’Reilly agrees to extend Man City deal despite looming punishment",
@@ -15,76 +63,28 @@
    "time": "2026-12-22T20:10:00Z"
   },
   {
+   "title": "Watch Manchester City vs Hull City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-22T20:05:12Z"
+  },
+  {
    "title": "Man City should have transfer embargo to block January deals - pundit",
    "img": null,
    "video": null,
    "time": "2026-12-22T20:00:00Z"
-  },
-  {
-   "title": "Report: Nico O'Reilly set to sign new Manchester City deal",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T19:15:00Z"
-  },
-  {
-   "title": "Rayan Cherki is a risk-taker Enzo Maresca will never truly appreciate at Man City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T19:15:00Z"
-  },
-  {
-   "title": "Manchester City prepare €10 million move for defender tracked by Barcelona – report",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T19:01:22Z"
-  },
-  {
-   "title": "Manchester City Are In The Running To Land This Talented Striker: Should Maresca Go For Him?",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T19:00:00Z"
-  },
-  {
-   "title": "Man City deliver knockout blow to Chelsea as key star agrees lucrative new Etihad contract",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T18:54:05Z"
-  },
-  {
-   "title": "Manchester City owners were given £120m in taxpayer-funded loans",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T18:40:00Z"
-  },
-  {
-   "title": "Premier League urged to keep fans and staff in mind over City sanctions - Morning Star | The People’s Daily | Morning Star",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T18:30:05Z"
-  },
-  {
-   "title": "Watch: Manchester City duo Erling Haaland and Josko Gvardiol bring festive cheer to care home in Christmas visit",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T18:11:00Z"
-  },
-  {
-   "title": "Man City's potential punishments revealed as they learn date of 114 charges fate",
-   "img": null,
-   "video": null,
-   "time": "2026-12-22T18:00:00Z"
   }
  ],
  "ticker": [
+  "Man Utd target La Liga striker after Watkins rules out move - Paper Round",
+  "Newcastle United – Manchester City – live · stream · lineups | Premier League | All Football - 懂球帝",
+  "Everton vs Manchester City Live Stream – Where to Watch Premier League Free in HD | All Football - 懂球帝",
+  "Nico O'Reilly becomes first Man City star to agree new deal since guilty verdict",
+  "Release clause and loan: Manchester City close to snatching Barcelona's prized target",
+  "Joe Hart weighs in on Gianluigi Donnarumma's Manchester City struggles",
+  "What's Next In Manchester City Scandal After Appealing Financial Wrongdoing Verdict?",
   "Manchester City appeal hearing ends, ruling due by January 20",
-  "Nico O’Reilly agrees to extend Man City deal despite looming punishment",
-  "Man City should have transfer embargo to block January deals - pundit",
-  "Report: Nico O'Reilly set to sign new Manchester City deal",
-  "Rayan Cherki is a risk-taker Enzo Maresca will never truly appreciate at Man City",
-  "Manchester City prepare €10 million move for defender tracked by Barcelona – report",
-  "Manchester City Are In The Running To Land This Talented Striker: Should Maresca Go For Him?",
-  "Man City deliver knockout blow to Chelsea as key star agrees lucrative new Etihad contract",
-  "Manchester City owners were given £120m in taxpayer-funded loans",
-  "Premier League urged to keep fans and staff in mind over City sanctions - Morning Star | The People’s Daily | Morning Star"
+  "Man City charges latest, live updates, appeal news and reaction after guilty verdict from independent commission",
+  "Nico O’Reilly agrees to extend Man City deal despite looming punishment"
  ]
 }
