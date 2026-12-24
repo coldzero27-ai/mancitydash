@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-24T01:42:44Z",
+ "updated": "2026-12-24T08:26:20Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Who is Holmes Junior? Man City target’s age and contract",
+   "title": "Nico O’Reilly will quit Man City for new club if appeal fails regardless of new deal - view",
    "img": null,
    "video": null,
-   "time": "2026-12-24T01:00:00Z"
+   "time": "2026-12-24T07:45:00Z"
+  },
+  {
+   "title": "Enzo Maresca throws his support behind his number-one keeper and Manchester City need him to respond",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T07:26:00Z"
+  },
+  {
+   "title": "Everton exploring £8.5m 'coup' for star 'with potential to be next Erling Haaland' - Norwegian expert",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T07:00:00Z"
+  },
+  {
+   "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T06:54:29Z"
+  },
+  {
+   "title": "How far Manchester City have come will be tested against Newcastle",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T06:47:00Z"
+  },
+  {
+   "title": "TV kick-offs make fans' festive travel woes worse",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T06:12:18Z"
+  },
+  {
+   "title": "Forgotten City man beginning to show his true colours",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T05:00:00Z"
+  },
+  {
+   "title": "Manchester City (DANTE) v Manchester UTD (GRIMACE) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T04:40:03Z"
+  },
+  {
+   "title": "Manchester City (DANTE) v Arsenal (EXECUTIONER) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T04:40:02Z"
   },
   {
    "title": "Will Maresca drop Donnarumma? Five errors and counting for the Champions League winner",
@@ -21,70 +69,22 @@
    "time": "2026-12-23T23:49:30Z"
   },
   {
-   "title": "Chelsea (CROWN) v Manchester City (STORM) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T23:30:38Z"
-  },
-  {
-   "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T23:16:00Z"
-  },
-  {
-   "title": "Manchester City (STORM) v Arsenal (RIVAL) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T22:49:55Z"
-  },
-  {
-   "title": "Barcelona wait to pounce on rising US star despite his agreement with Manchester City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T22:48:30Z"
-  },
-  {
    "title": "Kevin De Bruyne begins new life after Napoli nightmare",
    "img": null,
    "video": null,
    "time": "2026-12-23T22:45:09Z"
-  },
-  {
-   "title": "New Nico O'Reilly deal proves Man City still the place to be, claims Enzo Maresca as boss lifts lid on January transfers",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T22:36:00Z"
-  },
-  {
-   "title": "Arsenal (RIVAL) v Manchester City (STORM) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T21:32:14Z"
-  },
-  {
-   "title": "Nico O’Reilly’s new Man City deal branded meaningless amid impending verdict",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T21:00:06Z"
-  },
-  {
-   "title": "Enzo Maresca makes Manchester City transfer claim despite 114 charge",
-   "img": null,
-   "video": null,
-   "time": "2026-12-23T20:19:41Z"
   }
  ],
  "ticker": [
-  "Who is Holmes Junior? Man City target’s age and contract",
-  "Will Maresca drop Donnarumma? Five errors and counting for the Champions League winner",
-  "Manchester City owners under scrutiny over £120M taxpayer-funded property deal",
-  "Chelsea (CROWN) v Manchester City (STORM) Odds",
-  "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
-  "Manchester City (STORM) v Arsenal (RIVAL) Odds",
-  "Barcelona wait to pounce on rising US star despite his agreement with Manchester City",
-  "Kevin De Bruyne begins new life after Napoli nightmare",
-  "New Nico O'Reilly deal proves Man City still the place to be, claims Enzo Maresca as boss lifts lid on January transfers",
-  "Arsenal (RIVAL) v Manchester City (STORM) Odds"
+  "Nico O’Reilly will quit Man City for new club if appeal fails regardless of new deal - view",
+  "Enzo Maresca throws his support behind his number-one keeper and Manchester City need him to respond",
+  "Everton exploring £8.5m 'coup' for star 'with potential to be next Erling Haaland' - Norwegian expert",
+  "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
+  "How far Manchester City have come will be tested against Newcastle",
+  "TV kick-offs make fans' festive travel woes worse",
+  "Forgotten City man beginning to show his true colours",
+  "Manchester City (DANTE) v Manchester UTD (GRIMACE) Odds",
+  "Manchester City (DANTE) v Arsenal (EXECUTIONER) Odds",
+  "Will Maresca drop Donnarumma? Five errors and counting for the Champions League winner"
  ]
 }
