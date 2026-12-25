@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-24T21:06:08Z",
+ "updated": "2026-12-25T01:34:56Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Liverpool (THREAT) v Manchester City (DANTE) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-25T01:05:01Z"
+  },
+  {
+   "title": "Arsenal (GRIMACE) v Manchester City (DANTE) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-25T00:46:40Z"
+  },
+  {
+   "title": "Manchester City (DANTE) v Manchester UTD (FAITH) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-25T00:46:38Z"
+  },
+  {
+   "title": "Newcastle United vs Manchester City Predictions Saturday (8pm KO)",
+   "img": null,
+   "video": null,
+   "time": "2026-12-25T00:37:30Z"
+  },
+  {
+   "title": "Botman To Play From The Start | 4-2-3-1 Newcastle United Predicted Lineup Vs Manchester City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T22:20:00Z"
+  },
+  {
+   "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T21:22:00Z"
+  },
+  {
+   "title": "Manchester United and Manchester City Face Relegation Worries - 조선일보",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T21:08:47Z"
+  },
+  {
+   "title": "Newcastle vs Manchester City: Barnes tests City's fragile away form",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T21:00:40Z"
+  },
+  {
+   "title": "Will Maresca Make Any Changes? | 4-2-3-1 Manchester City Predicted Lineup Vs Newcastle United",
+   "img": null,
+   "video": null,
+   "time": "2026-12-24T21:00:00Z"
+  },
   {
    "title": "Manchester UTD (UNLEASHED) v Manchester City (ORACLE) Odds",
    "img": null,
@@ -19,72 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-24T20:33:13Z"
-  },
-  {
-   "title": "Manchester City Face Transfer Battle to Sign Highly-Rated Newcastle United Rising Star",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T20:00:00Z"
-  },
-  {
-   "title": "Man City FFP: Appeal conclusion to take 'quite a bit' longer as 'more complicated' decision revealed",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T19:44:01Z"
-  },
-  {
-   "title": "Arsenal (TEMPEST) v Manchester City (ORACLE) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T19:01:44Z"
-  },
-  {
-   "title": "Manchester City (ORACLE) v Manchester UTD (UNLEASHED) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T19:01:22Z"
-  },
-  {
-   "title": "PREVIEW | Newcastle vs Manchester City: team news, lineups, predictions (Premier League 26/12)",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T19:00:00Z"
-  },
-  {
-   "title": "Newcastle United vs Manchester City Predictions Saturday (8pm KO)",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T18:37:25Z"
-  },
-  {
-   "title": "Hull City v Liverpool: Key stats and talking points",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T18:12:01Z"
-  },
-  {
-   "title": "Coventry City v Chelsea: Key stats and talking points",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T18:11:02Z"
-  },
-  {
-   "title": "Inside City 531: Festive special!",
-   "img": null,
-   "video": null,
-   "time": "2026-12-24T18:00:00Z"
   }
  ],
  "ticker": [
-  "Manchester UTD (UNLEASHED) v Manchester City (ORACLE) Odds",
-  "Manchester City (ORACLE) v Arsenal (TEMPEST) Odds",
-  "Newcastle United vs Manchester City: Sky Sports TV channel, live stream and kick-off time",
-  "Manchester City Face Transfer Battle to Sign Highly-Rated Newcastle United Rising Star",
-  "Man City FFP: Appeal conclusion to take 'quite a bit' longer as 'more complicated' decision revealed",
-  "Arsenal (TEMPEST) v Manchester City (ORACLE) Odds",
-  "Manchester City (ORACLE) v Manchester UTD (UNLEASHED) Odds",
-  "PREVIEW | Newcastle vs Manchester City: team news, lineups, predictions (Premier League 26/12)",
+  "Liverpool (THREAT) v Manchester City (DANTE) Odds",
+  "Arsenal (GRIMACE) v Manchester City (DANTE) Odds",
+  "Manchester City (DANTE) v Manchester UTD (FAITH) Odds",
   "Newcastle United vs Manchester City Predictions Saturday (8pm KO)",
-  "Hull City v Liverpool: Key stats and talking points"
+  "Botman To Play From The Start | 4-2-3-1 Newcastle United Predicted Lineup Vs Manchester City",
+  "Maresca: City need to recover early-season form to challenge Arsenal",
+  "Manchester United and Manchester City Face Relegation Worries - 조선일보",
+  "Newcastle vs Manchester City: Barnes tests City's fragile away form",
+  "Will Maresca Make Any Changes? | 4-2-3-1 Manchester City Predicted Lineup Vs Newcastle United",
+  "Manchester UTD (UNLEASHED) v Manchester City (ORACLE) Odds"
  ]
 }
