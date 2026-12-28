@@ -1,12 +1,48 @@
 {
- "updated": "2026-12-27T21:16:49Z",
+ "updated": "2026-12-28T01:29:39Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Goalkeepers are different – ask Donnarumma",
+   "title": "Mateo Kovačić Transfer from Manchester City to Trabzonspor",
    "img": null,
    "video": null,
-   "time": "2026-12-27T20:56:45Z"
+   "time": "2026-12-28T00:38:28Z"
+  },
+  {
+   "title": "Inter Milan to offer Gianluigi Donnarumma a Man City exit?- Paper Talk",
+   "img": null,
+   "video": null,
+   "time": "2026-12-27T23:56:00Z"
+  },
+  {
+   "title": "One Manchester City superstar is making a difference in a way that cannot be ignored",
+   "img": null,
+   "video": null,
+   "time": "2026-12-27T23:16:00Z"
+  },
+  {
+   "title": "Liverpool (TROOPER) v Manchester City (HAYMAKER) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-27T23:04:15Z"
+  },
+  {
+   "title": "Donnarumma does it again, but luckily for Man City so do Haaland and Doku",
+   "img": null,
+   "video": null,
+   "time": "2026-12-27T22:48:19Z"
+  },
+  {
+   "title": "Manchester City displayed an important trait late on to see off Newcastle United",
+   "img": null,
+   "video": null,
+   "time": "2026-12-27T22:07:00Z"
+  },
+  {
+   "title": "Liverpool's next 5 games compared to Arsenal and Man City as Gunners drop points",
+   "img": null,
+   "video": null,
+   "time": "2026-12-27T21:48:03Z"
   },
   {
    "title": "Inter weigh up Donnarumma move - Monday's gossip",
@@ -19,18 +55,6 @@
    "img": null,
    "video": null,
    "time": "2026-12-27T20:47:04Z"
-  },
-  {
-   "title": "Manchester City (GLORY) v Chelsea (ASSASSIN) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-27T20:47:00Z"
-  },
-  {
-   "title": "Man City XI vs Everton: Confirmed team news and predicted lineup",
-   "img": null,
-   "video": null,
-   "time": "2026-12-27T20:20:46Z"
   },
   {
    "title": "Everton v Manchester City: preview, betting tips and best odds",
@@ -49,42 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-27T19:16:24Z"
-  },
-  {
-   "title": "PREVIEW | Everton vs Manchester City: team news, lineups, predictions (Premier League 29/12)",
-   "img": null,
-   "video": null,
-   "time": "2026-12-27T19:15:00Z"
-  },
-  {
-   "title": "Training: Eyes on Everton",
-   "img": null,
-   "video": null,
-   "time": "2026-12-27T19:00:00Z"
-  },
-  {
-   "title": "Match Report. Newcastle United 1 Manchester City 2",
-   "img": null,
-   "video": null,
-   "time": "2026-12-27T18:55:42Z"
-  },
-  {
-   "title": "Preview: Everton vs. Manchester City - prediction, team news, lineups",
-   "img": null,
-   "video": null,
-   "time": "2026-12-27T18:01:41Z"
   }
  ],
  "ticker": [
-  "Goalkeepers are different – ask Donnarumma",
+  "Mateo Kovačić Transfer from Manchester City to Trabzonspor",
+  "Inter Milan to offer Gianluigi Donnarumma a Man City exit?- Paper Talk",
+  "One Manchester City superstar is making a difference in a way that cannot be ignored",
+  "Liverpool (TROOPER) v Manchester City (HAYMAKER) Odds",
+  "Donnarumma does it again, but luckily for Man City so do Haaland and Doku",
+  "Manchester City displayed an important trait late on to see off Newcastle United",
+  "Liverpool's next 5 games compared to Arsenal and Man City as Gunners drop points",
   "Inter weigh up Donnarumma move - Monday's gossip",
   "Manchester City (GLORY) v Arsenal (ORACLE) Odds",
-  "Manchester City (GLORY) v Chelsea (ASSASSIN) Odds",
-  "Man City XI vs Everton: Confirmed team news and predicted lineup",
-  "Everton v Manchester City: preview, betting tips and best odds",
-  "Donnarumma linked with Inter move as Manchester City keeper struggles",
-  "Manchester City seal deal: Barcelona miss out on 'precious gem' who played for Real Madrid",
-  "PREVIEW | Everton vs Manchester City: team news, lineups, predictions (Premier League 29/12)",
-  "Training: Eyes on Everton"
+  "Everton v Manchester City: preview, betting tips and best odds"
  ]
 }
