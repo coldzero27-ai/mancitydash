@@ -1,18 +1,66 @@
 {
- "updated": "2026-12-31T17:44:19Z",
+ "updated": "2026-12-31T23:14:51Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "‘I just play my game’ - Nico O’Reilly happy adapting to different roles at Manchester City",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T22:00:00Z"
+  },
+  {
+   "title": "Premier League Matchweek 19 schedule, how to watch: Man City hosts Tottenham",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T21:56:28Z"
+  },
+  {
+   "title": "Manchester UTD (ASSASSIN) v Manchester City (TEMPEST) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T20:54:07Z"
+  },
+  {
+   "title": "Man City Midfielder 'Seriously Considering' Etihad Stadium Exit Confirms Fabrizio Romano",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T20:00:33Z"
+  },
+  {
+   "title": "Henrik Rydstrom interview: Hammarby coach talks tactical innovation, the rise of relationism and his Columbus Crew exit",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T19:39:48Z"
+  },
+  {
+   "title": "Manchester City (TEMPEST) v Manchester UTD (ASSASSIN) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T19:19:45Z"
+  },
+  {
+   "title": "Sky Sports: Man City ready to sell star in January",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T17:50:00Z"
+  },
+  {
+   "title": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit​",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T17:37:36Z"
+  },
+  {
+   "title": "Lewis-Skelly ‘hugely frustrated’ at Arsenal as Chelsea, Man Utd, Liverpool and Man City circle",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T17:22:43Z"
+  },
   {
    "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
    "img": null,
    "video": null,
    "time": "2026-12-31T17:05:55Z"
-  },
-  {
-   "title": "Super Sunday tips: Man City vs Tottenham predictions, best bets and Premier League preview",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T17:03:45Z"
   },
   {
    "title": "Liverpool (CHAOS) v Manchester City (MJ) Odds",
@@ -25,66 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-31T16:30:00Z"
-  },
-  {
-   "title": "Heritage | Magic moments against City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T16:29:01Z"
-  },
-  {
-   "title": "Rayan Cherki's Manchester City Exit Stance Clarified by Fabrizio Romano in New Update",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T16:00:39Z"
-  },
-  {
-   "title": "Kit colours for Manchester City vs Spurs confirmed",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T16:00:00Z"
-  },
-  {
-   "title": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T16:00:00Z"
-  },
-  {
-   "title": "Watch: City's Best Moments of 2026",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T16:00:00Z"
-  },
-  {
-   "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T15:32:45Z"
-  },
-  {
-   "title": "The Best Men's images of 2026",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T14:38:00Z"
-  },
-  {
-   "title": "\"Imminent betrayal\": Donnarumma offers big sacrifice to leave Manchester City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T14:37:30Z"
   }
  ],
  "ticker": [
-  "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
-  "Super Sunday tips: Man City vs Tottenham predictions, best bets and Premier League preview",
-  "Liverpool (CHAOS) v Manchester City (MJ) Odds",
-  "Man City Transfer Rumour: Manchester City Consider Recalling Divin Mubama from Southampton Loan as New Move Elsewhere Is Explored",
-  "Heritage | Magic moments against City",
-  "Rayan Cherki's Manchester City Exit Stance Clarified by Fabrizio Romano in New Update",
-  "Kit colours for Manchester City vs Spurs confirmed",
-  "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
-  "Watch: City's Best Moments of 2026",
-  "Sutton's predictions v singer-songwriter & Spurs fan Nippa"
+  "‘I just play my game’ - Nico O’Reilly happy adapting to different roles at Manchester City",
+  "Premier League Matchweek 19 schedule, how to watch: Man City hosts Tottenham",
+  "Manchester UTD (ASSASSIN) v Manchester City (TEMPEST) Odds",
+  "Man City Midfielder 'Seriously Considering' Etihad Stadium Exit Confirms Fabrizio Romano",
+  "Henrik Rydstrom interview: Hammarby coach talks tactical innovation, the rise of relationism and his Columbus Crew exit",
+  "Manchester City (TEMPEST) v Manchester UTD (ASSASSIN) Odds",
+  "Sky Sports: Man City ready to sell star in January",
+  "Teenager JJ Gabriel joins Real Madrid after Manchester United exit​",
+  "Lewis-Skelly ‘hugely frustrated’ at Arsenal as Chelsea, Man Utd, Liverpool and Man City circle",
+  "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more"
  ]
 }
