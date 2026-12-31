@@ -1,12 +1,66 @@
 {
- "updated": "2026-12-30T21:36:30Z",
+ "updated": "2026-12-31T02:15:47Z",
  "source": "bbc + google news (server-side)",
  "news": [
   {
-   "title": "Manchester City Consider January Recall of On-Loan Championship Striker",
+   "title": "Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point",
    "img": null,
    "video": null,
-   "time": "2026-12-30T19:45:00Z"
+   "time": "2026-12-31T01:32:49Z"
+  },
+  {
+   "title": "A different element is needed to add teeth to the Manchester City attack",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T00:31:00Z"
+  },
+  {
+   "title": "If Enzo Maresca won’t turn to a Manchester City favourite when they need a spark, when will he?",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T23:56:00Z"
+  },
+  {
+   "title": "Manchester City (RESISTANCE) v Manchester UTD (RIVAL) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T23:32:48Z"
+  },
+  {
+   "title": "Arteta hails Arsenal's 'maturity and conviction' after extending Premier League lead",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T23:23:00Z"
+  },
+  {
+   "title": "Everton hold Manchester City to goalless draw, Leeds thrash Hull 5-0 | The Business Guardian - newspaper",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T23:04:59Z"
+  },
+  {
+   "title": "Rayan Cherki, Enzo Fernandez or Phil Foden? It is Manchester City’s defining dilemma - The Athletic",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T22:41:09Z"
+  },
+  {
+   "title": "Arsenal (STORM) v Manchester City (RESISTANCE) Odds",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T22:40:11Z"
+  },
+  {
+   "title": "Fulham vs Arsenal LIVE: Gunners come from behind to win as they go six points clear of Man City at the top",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T22:13:40Z"
+  },
+  {
+   "title": "🔴 CCTV appeal after 'attack on Tesco staff in alley' in Manchester city centre",
+   "img": null,
+   "video": null,
+   "time": "2026-12-30T20:48:04Z"
   },
   {
    "title": "Everton hold Manchester City to goalless draw at the Hill Dickinson Stadium",
@@ -19,72 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-30T18:43:12Z"
-  },
-  {
-   "title": "Phil Foden: Man City exit is no longer unthinkable after freeze-out",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T18:00:00Z"
-  },
-  {
-   "title": "Everton Fan View: The Fans Delivered vs Manchester City",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T17:50:32Z"
-  },
-  {
-   "title": "Watch: The Samba's at the Christmas markets",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T17:30:00Z"
-  },
-  {
-   "title": "Sources reveal Inter's chances of agreeing Man City Donnarumma deal",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T17:00:00Z"
-  },
-  {
-   "title": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T16:52:50Z"
-  },
-  {
-   "title": "Manchester City (SMHAMILA) v Manchester UTD (CHAOS) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T16:43:53Z"
-  },
-  {
-   "title": "Man City youngster O'Reilly targets big 2027 after breakthrough year",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T16:34:27Z"
-  },
-  {
-   "title": "\"We Are Where We Want to Be\" - Enzo Maresca Plays Down Manchester City Title Race Worries",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T16:16:00Z"
-  },
-  {
-   "title": "Man City stumble in Everton stalemate",
-   "img": null,
-   "video": null,
-   "time": "2026-12-30T16:00:00Z"
   }
  ],
  "ticker": [
-  "Manchester City Consider January Recall of On-Loan Championship Striker",
-  "Everton hold Manchester City to goalless draw at the Hill Dickinson Stadium",
-  "Phil Foden backed for reunion at Champions League challengers amid cold shoulder at Man City",
-  "Phil Foden: Man City exit is no longer unthinkable after freeze-out",
-  "Everton Fan View: The Fans Delivered vs Manchester City",
-  "Watch: The Samba's at the Christmas markets",
-  "Sources reveal Inter's chances of agreeing Man City Donnarumma deal",
-  "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
-  "Manchester City (SMHAMILA) v Manchester UTD (CHAOS) Odds",
-  "Man City youngster O'Reilly targets big 2027 after breakthrough year"
+  "Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point",
+  "A different element is needed to add teeth to the Manchester City attack",
+  "If Enzo Maresca won’t turn to a Manchester City favourite when they need a spark, when will he?",
+  "Manchester City (RESISTANCE) v Manchester UTD (RIVAL) Odds",
+  "Arteta hails Arsenal's 'maturity and conviction' after extending Premier League lead",
+  "Everton hold Manchester City to goalless draw, Leeds thrash Hull 5-0 | The Business Guardian - newspaper",
+  "Rayan Cherki, Enzo Fernandez or Phil Foden? It is Manchester City’s defining dilemma - The Athletic",
+  "Arsenal (STORM) v Manchester City (RESISTANCE) Odds",
+  "Fulham vs Arsenal LIVE: Gunners come from behind to win as they go six points clear of Man City at the top",
+  "🔴 CCTV appeal after 'attack on Tesco staff in alley' in Manchester city centre"
  ]
 }
