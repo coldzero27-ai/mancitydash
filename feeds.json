@@ -1,18 +1,48 @@
 {
- "updated": "2026-12-31T23:14:51Z",
+ "updated": "2027-01-01T03:55:39Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Manchester City (THREAT) v Chelsea (GREED) Odds",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T02:43:18Z"
+  },
+  {
+   "title": "Manchester City (THREAT) v Arsenal (HAYMAKER) Odds",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T02:43:18Z"
+  },
+  {
+   "title": "Arsenal (HAYMAKER) v Manchester City (THREAT) Odds",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T02:43:18Z"
+  },
+  {
+   "title": "Chelsea (GREED) v Manchester City (THREAT) Odds",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T01:45:12Z"
+  },
+  {
+   "title": "Fireworks ring in 2027 in Manchester city centre",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T01:26:00Z"
+  },
+  {
+   "title": "City v Spurs - 2 Jan 2027",
+   "img": null,
+   "video": null,
+   "time": "2026-12-31T22:12:55Z"
+  },
   {
    "title": "‘I just play my game’ - Nico O’Reilly happy adapting to different roles at Manchester City",
    "img": null,
    "video": null,
    "time": "2026-12-31T22:00:00Z"
-  },
-  {
-   "title": "Premier League Matchweek 19 schedule, how to watch: Man City hosts Tottenham",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T21:56:28Z"
   },
   {
    "title": "Manchester UTD (ASSASSIN) v Manchester City (TEMPEST) Odds",
@@ -21,28 +51,10 @@
    "time": "2026-12-31T20:54:07Z"
   },
   {
-   "title": "Man City Midfielder 'Seriously Considering' Etihad Stadium Exit Confirms Fabrizio Romano",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T20:00:33Z"
-  },
-  {
-   "title": "Henrik Rydstrom interview: Hammarby coach talks tactical innovation, the rise of relationism and his Columbus Crew exit",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T19:39:48Z"
-  },
-  {
    "title": "Manchester City (TEMPEST) v Manchester UTD (ASSASSIN) Odds",
    "img": null,
    "video": null,
    "time": "2026-12-31T19:19:45Z"
-  },
-  {
-   "title": "Sky Sports: Man City ready to sell star in January",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T17:50:00Z"
   },
   {
    "title": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit​",
@@ -61,30 +73,18 @@
    "img": null,
    "video": null,
    "time": "2026-12-31T17:05:55Z"
-  },
-  {
-   "title": "Liverpool (CHAOS) v Manchester City (MJ) Odds",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T16:50:46Z"
-  },
-  {
-   "title": "Man City Transfer Rumour: Manchester City Consider Recalling Divin Mubama from Southampton Loan as New Move Elsewhere Is Explored",
-   "img": null,
-   "video": null,
-   "time": "2026-12-31T16:30:00Z"
   }
  ],
  "ticker": [
+  "Manchester City (THREAT) v Chelsea (GREED) Odds",
+  "Manchester City (THREAT) v Arsenal (HAYMAKER) Odds",
+  "Arsenal (HAYMAKER) v Manchester City (THREAT) Odds",
+  "Chelsea (GREED) v Manchester City (THREAT) Odds",
+  "Fireworks ring in 2027 in Manchester city centre",
+  "City v Spurs - 2 Jan 2027",
   "‘I just play my game’ - Nico O’Reilly happy adapting to different roles at Manchester City",
-  "Premier League Matchweek 19 schedule, how to watch: Man City hosts Tottenham",
   "Manchester UTD (ASSASSIN) v Manchester City (TEMPEST) Odds",
-  "Man City Midfielder 'Seriously Considering' Etihad Stadium Exit Confirms Fabrizio Romano",
-  "Henrik Rydstrom interview: Hammarby coach talks tactical innovation, the rise of relationism and his Columbus Crew exit",
   "Manchester City (TEMPEST) v Manchester UTD (ASSASSIN) Odds",
-  "Sky Sports: Man City ready to sell star in January",
-  "Teenager JJ Gabriel joins Real Madrid after Manchester United exit​",
-  "Lewis-Skelly ‘hugely frustrated’ at Arsenal as Chelsea, Man Utd, Liverpool and Man City circle",
-  "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more"
+  "Teenager JJ Gabriel joins Real Madrid after Manchester United exit​"
  ]
 }
