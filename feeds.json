@@ -1,24 +1,54 @@
 {
- "updated": "2027-01-01T20:16:42Z",
+ "updated": "2027-01-02T01:27:39Z",
  "source": "bbc + google news (server-side)",
  "news": [
+  {
+   "title": "Enzo Maresca still has trust in a Manchester City star to perform when his team needs him",
+   "img": null,
+   "video": null,
+   "time": "2027-01-02T01:14:00Z"
+  },
+  {
+   "title": "Liverpool (MARS) v Manchester City (CHASER) Odds",
+   "img": null,
+   "video": null,
+   "time": "2027-01-02T00:48:06Z"
+  },
+  {
+   "title": "Manchester City (CHASER) v Arsenal (GRIMACE) Odds",
+   "img": null,
+   "video": null,
+   "time": "2027-01-02T00:48:06Z"
+  },
+  {
+   "title": "Samir Nasri: Manchester United's signings are very poor, and Bouaddi is the answer to Cherki's problem",
+   "img": null,
+   "video": null,
+   "time": "2027-01-02T00:04:16Z"
+  },
+  {
+   "title": "Man Utd open talks with Paris FC to sign defender Mohamed Sylla with PSG also interested - Paper Talk",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T22:20:27Z"
+  },
+  {
+   "title": "Manchester City Assessing Goalkeeper Options Amid Gianluigi Donnarumma’s Uncertain Future",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T22:00:00Z"
+  },
+  {
+   "title": "Enzo Maresca reveals secret manager chat and makes Pep-Fergie replacement claim",
+   "img": null,
+   "video": null,
+   "time": "2027-01-01T20:49:00Z"
+  },
   {
    "title": "Enzo Maresca Issues Workload Warning to Manchester City Squad Ahead of Hectic January 2027 Fixture List",
    "img": null,
    "video": null,
-   "time": "2027-01-01T20:00:00Z"
-  },
-  {
-   "title": "Tottenham XI vs Man City: Confirmed team news and predicted lineup",
-   "img": null,
-   "video": null,
-   "time": "2027-01-01T19:51:53Z"
-  },
-  {
-   "title": "Manchester City vs Tottenham Hotspur predictions: City to bounce back",
-   "img": null,
-   "video": null,
-   "time": "2027-01-01T19:37:21Z"
+   "time": "2027-01-01T20:00:34Z"
   },
   {
    "title": "Premier League odds matchday 19: Brighton vs Man Utd, Man City vs Spurs, Chelsea vs Newcastle and more",
@@ -43,48 +73,18 @@
    "img": null,
    "video": null,
    "time": "2027-01-01T18:50:00Z"
-  },
-  {
-   "title": "Sports business in 2026: Manchester City, FIFA and MLB controversies",
-   "img": null,
-   "video": null,
-   "time": "2027-01-01T17:40:00Z"
-  },
-  {
-   "title": "Why Palermo promotion could be significant for Man City and CFG future plans",
-   "img": null,
-   "video": null,
-   "time": "2027-01-01T17:24:52Z"
-  },
-  {
-   "title": "Analysing Spurs ahead of Sunday’s Premier League clash",
-   "img": null,
-   "video": null,
-   "time": "2027-01-01T16:54:47Z"
-  },
-  {
-   "title": "Manchester City vs Tottenham: six-point gap puts focus on Etihad response",
-   "img": null,
-   "video": null,
-   "time": "2027-01-01T16:44:51Z"
-  },
-  {
-   "title": "Ally vs Fletch: Brighton backed to halt Man Utd revival",
-   "img": null,
-   "video": null,
-   "time": "2027-01-01T16:42:00Z"
   }
  ],
  "ticker": [
+  "Enzo Maresca still has trust in a Manchester City star to perform when his team needs him",
+  "Liverpool (MARS) v Manchester City (CHASER) Odds",
+  "Manchester City (CHASER) v Arsenal (GRIMACE) Odds",
+  "Samir Nasri: Manchester United's signings are very poor, and Bouaddi is the answer to Cherki's problem",
+  "Man Utd open talks with Paris FC to sign defender Mohamed Sylla with PSG also interested - Paper Talk",
+  "Manchester City Assessing Goalkeeper Options Amid Gianluigi Donnarumma’s Uncertain Future",
+  "Enzo Maresca reveals secret manager chat and makes Pep-Fergie replacement claim",
   "Enzo Maresca Issues Workload Warning to Manchester City Squad Ahead of Hectic January 2027 Fixture List",
-  "Tottenham XI vs Man City: Confirmed team news and predicted lineup",
-  "Manchester City vs Tottenham Hotspur predictions: City to bounce back",
   "Premier League odds matchday 19: Brighton vs Man Utd, Man City vs Spurs, Chelsea vs Newcastle and more",
-  "Ripple effect of Man City's appeal could be devastating for Premier League",
-  "Man City star seeking January exit – months after being denied Man United move",
-  "Manchester City v Tottenham - Opta Predictor",
-  "Sports business in 2026: Manchester City, FIFA and MLB controversies",
-  "Why Palermo promotion could be significant for Man City and CFG future plans",
-  "Analysing Spurs ahead of Sunday’s Premier League clash"
+  "Ripple effect of Man City's appeal could be devastating for Premier League"
  ]
 }
